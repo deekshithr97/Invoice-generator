@@ -1,0 +1,13 @@
+{
+  "name": "invoicegen",
+  "private": true,
+  "version": "0.0.0",
+  "description": "A simple invoice generator application",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["invoice", "generator", "html", "css", "javascript"],
+  "author": "Deekshith",
+  "license": "MIT"
+}
